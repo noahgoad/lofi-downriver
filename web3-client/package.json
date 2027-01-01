@@ -1,0 +1,20 @@
+{
+  "name": "market-tools",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild river-sui.mjs --bundle --format=esm --minify --outfile=../river-sui.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mysten/kiosk": "^2.0.6",
+    "@mysten/sui": "^3.2.0",
+    "@wallet-standard/app": "^1.1.1",
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}

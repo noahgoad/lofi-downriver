@@ -1,0 +1,7 @@
+{
+  "network": "testnet",
+  "packageId": "0xa982185a5ac5d76fae8363e28b8093f1c625a33f1f1c639aff58787180ccee04",
+  "coinType": "0xa982185a5ac5d76fae8363e28b8093f1c625a33f1f1c639aff58787180ccee04::tlofi::TLOFI",
+  "issuer": "0x43ec4be251f00b29e019b7a90c8bd74952f9af868144a406c2226eeb37874724",
+  "digest": "BGmFTLeXyHLVwL7Reip2unBNo5LSubim6bfsd51JTJk8"
+}

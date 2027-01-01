@@ -1,0 +1,302 @@
+body #tela .capa .cC{--w:max(103vw,183.2vh);aspect-ratio:16/9;left:calc((100vw - var(--w))*.66);top:calc((100vh - var(--w)*.5625)*.52)}
+body #tela .capa img{object-fit:cover;object-position:75% 50%}
+body #tela .capa .cL,body #tela .capa i{display:none}
+body #tela .capa u{background:#fff6cd;box-shadow:0 0 10px 2px #b9f6feab}
+@media(max-aspect-ratio:1/1){body #tela .capa .cC{--w:120vh;left:calc((100vw - var(--w))*.8);top:0}body #tela .capa:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 31%,#191634 68%)}body #tela .abre{top:auto;bottom:4vh;left:50%;transform:translateX(-50%);max-width:88vw;width:350px}body #tela .abre>.lista button.bt{min-height:36px}body #tela .abre h1{margin-bottom:12px}}
+
+body #carrega{background:linear-gradient(105deg,#140e33e8,#21174fa1),url('arte/downriver-raft.png') center/cover;color:#ffe7b1;font-family:system-ui,sans-serif}
+body #carrega h1{font:900 clamp(30px,5vw,66px)/1.1 system-ui,sans-serif;color:#fff0b8;letter-spacing:-.045em;text-shadow:0 4px #a65a41,0 7px #281539}
+body #carrega .roda{border:3px solid #b895d6;border-top-color:#ffc14b}
+@font-face{font-family:Pixelify;src:url(arte/kit/pixelify-sans-latin-wght-normal.woff2);font-weight:400 700;font-display:swap}
+@font-face{font-family:Silkscreen;src:url(arte/kit/silkscreen-latin-700-normal.woff2);font-weight:700;font-display:swap}
+:root{
+ --font-display-face:Pixelify;--font-title-face:Silkscreen;
+ --kit-panel:url(arte/kit/panel.png);--kit-panel-slice:23;
+ --kit-btn-purple:url(arte/kit/purple.png);--kit-btn-purple-down:var(--kit-btn-purple);
+ --kit-btn-gold:url(arte/kit/gold.png);--kit-btn-gold-down:var(--kit-btn-gold);
+ --kit-btn-coral:url(arte/kit/coral.png);--kit-btn-coral-down:var(--kit-btn-coral);
+ --kit-btn-slice:31;--kit-bar:var(--kit-panel);--kit-bar-gold:var(--kit-btn-gold);--kit-bar-slice:29;
+}
+body :is(#hud,#tela,#riverParty,#riverBoss,.knockHud,#carrega){--txt:var(--font-display);--tx:var(--color-paper);--tx2:#d6c9f9;--ouro2:#ffd95e;font-family:var(--txt);color:var(--tx)}
+body .bb-glass,body .bb-btn{box-sizing:border-box;box-shadow:none!important;background:none!important;border-radius:0!important;border-style:solid!important;border-color:transparent!important;clip-path:none!important}
+body .bb-glass{border-image:var(--kit-panel) 23 fill / 13px stretch!important;border-width:10px!important;backdrop-filter:none;filter:drop-shadow(0 3px 2px #0c0a2645)}
+body .bb-btn{border-image:var(--kit-btn-purple) 31 fill / 12px stretch!important;border-width:0!important;color:#fff3dc!important;font:700 16px/1.1 var(--font-display)!important;text-shadow:0 2px #39265899!important}
+body .bb-btn-lantern,body .bb-btn-danger{border-image-source:var(--kit-btn-gold)!important;color:#24102e!important;text-shadow:0 1px #ffedab80!important}
+body .bb-btn-danger{border-image-source:var(--kit-btn-coral)!important}
+body #tela .abre :is(.linguas,[data-a=prova],[data-a=passe]),body #tela :is([data-a=moAbre],[data-a=novid]),body #tela .abre .bt:before,body #tela .jan:before,body #tela .jan:after{display:none!important}
+body #tela .abre{width:min(32vw,320px)}
+body #tela .abre>.lista{padding:9px;gap:10px}
+body #tela .abre>.lista .bb-btn{min-height:52px;justify-content:center;padding:5px 14px;font-size:20px!important}
+body #tela .abre>.lista .bb-btn small{color:inherit;font-size:14px}
+body #tela .jan{background:#201635!important;background-clip:padding-box!important}
+body #tela .jan :is(header,footer,.rola){background-color:#211736}
+body #tela .jan :is(h2,h3,h4){font-family:Pixelify;color:#ffd97f}
+body #tela .jan .bb-btn{min-height:34px;padding:4px 12px;font-size:14px!important}
+body #tela .jan .bb-btn.icone{min-width:34px}
+body #hud #eu{width:278px;padding:0 5px 0 54px;min-height:68px;left:12px;top:12px}
+body #eu:before,body #eu .bv,body #hud :is(#busca,#onde,#dica),body #eu #xp .tx,body #menu:before,body #barra:before,body #barra .sl:before,body #barra .tranca{display:none!important}
+body #hud #eu .foto{width:46px;height:46px;border-radius:6px;box-shadow:none;background:#35265a}
+body #hud #eu .nv{top:31px;left:2px}
+body #hud #eu .linha{margin:0 0 2px}
+body #hud #eu .linha :is(b,.pv){font:700 15px/18px Pixelify}
+body #hud #eu .linha .pv{margin-right:47px}
+body #hud #eu .ouro{position:absolute;right:3px;top:0;margin:0;color:#ffd16a;font:700 14px Pixelify}
+body #hud #eu .kit-bar{height:19px;margin-bottom:2px}
+body .kit-bar>span{transition:width .16s}
+body #hud #eu :is(.bf,#xp .barra){height:3px;margin-top:2px}
+body #hud #eu #xp{margin:0}
+body #riverTask{position:absolute;top:calc(100% + 15px);left:-10px;max-width:278px;width:max-content;font:500 15px/1.2 Pixelify;padding:0 6px}
+#riverTask b{display:block;color:#ffcb64}
+body #hud #dir{right:12px;top:12px;width:auto}
+body #hud #mini{width:114px;height:114px;box-shadow:0 0 0 2px #27122e,0 0 0 4px #b97147}
+body #hud #menu{top:10px;bottom:auto;right:139px;gap:5px;opacity:1;align-items:start}
+body #hud #menu>button:not(:is([data-t=bag],[data-t=beasts],[data-t=pause],#riverMore,[data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts])),body #hud #menu :is(span,kbd){display:none!important}
+body #hud #menu .bb-btn{width:42px;height:42px;padding:0;justify-content:center}
+body #hud #menu .ic{font-size:23px}
+body #riverParty{top:10px;left:auto;right:280px;transform:none;text-align:right;max-width:225px}
+body #riverParty button.bb-btn{padding:6px 14px;min-height:42px}
+body #riverParty article{position:absolute;right:0;width:210px;text-align:center;padding:7px}
+body:not(.toque) #hud #barra{left:50%;transform:translateX(-50%);max-width:98vw;bottom:12px;opacity:1;flex-wrap:nowrap;gap:6px;padding:4px}
+body:not(.toque) #barra .sl.bb-btn{width:clamp(56px,7vw,92px);height:54px;min-height:0;padding:0;order:0}
+body:not(.toque) #barra .sl.pot{order:3}
+body #barra .sl kbd{top:3px;left:4px;background:#21183e;color:#fff3dc;font:700 11px/15px Pixelify;text-shadow:none}
+body #barra .sl .ico{font-size:38px}
+body #barra .sl .lvl{display:none}
+body #barra .sl .i{margin:5px 0 0 6px}
+
+
+
+body.riverFight :is(#alvo,#pede){visibility:hidden}
+body.riverFight aside.knockHud{top:auto;bottom:30%;max-width:45vw}
+body .knockHud.bb-glass{padding:3px 7px;font:600 16px Pixelify}
+body button.knockHud.bb-btn{padding:10px 20px;min-height:46px}
+body .knockHud kbd{background:#231534;color:#ffe6a4}
+body :is(.knockHud,#riverBoss,#riverTask,.bb-btn)[hidden]{display:none!important}
+@media(max-width:960px){
+
+body #hud #mini{width:80px;height:80px}
+body #hud #menu{right:103px}
+body #riverParty{right:245px}
+}
+@media(max-width:680px){
+body #hud #eu{width:204px;padding-left:47px}
+body #hud #eu .foto{width:41px}
+body #hud #eu .linha .pv{font-size:11px;margin-right:32px}
+body #riverTask{max-width:204px;font-size:13px}
+body #hud #menu{right:9px;top:102px}
+body #riverParty{right:102px}
+body #riverParty article{right:-82px}
+
+body:not(.toque) #barra .sl.bb-btn{width:42px;height:44px}
+body #tela .abre{width:min(320px,88vw)}
+}
+body.toque #hud #barra.bb-glass{border-image:none!important;border-width:0!important;filter:none}
+body.toque #barra .sl.bb-btn{min-height:0;padding:0}
+
+body #hud #menu:not(.expanded) :is([data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts]){display:none!important}
+body #hud #menu.expanded :is([data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts]){
+ display:flex!important;position:absolute;right:0;top:48px;width:136px;height:39px;flex-direction:row;font-size:14px!important;gap:7px;z-index:4
+}
+body #hud #menu.expanded [data-t=skills]{top:91px}
+body #hud #menu.expanded [data-t=quests]{top:134px}
+body #hud #menu.expanded :is([data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts]) span{display:inline!important;font:inherit}
+body #hud #menu #riverMore{display:flex!important;pointer-events:auto}
+body:not(.toque) #barra .soh{display:none!important}
+body #hud #menu,body #riverParty{z-index:31}
+body #hud #eu .ouro{max-width:65px}
+body #hud #eu .linha .pv{margin-right:60px}
+@media(max-width:1120px){}
+@media(max-width:680px){body #hud #eu .linha .pv{margin-right:34px}}
+@media(max-width:500px){body #hud #menu{top:99px}body #riverParty{top:54px}body #riverParty article{right:-86px}body #hud #eu{width:185px}body #hud #eu .linha b{display:none}}
+
+body #hud #menu.expanded :is([data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts]) span{position:static!important;transform:none!important;opacity:1!important;background:none!important;padding:0!important}
+body #hud #menu.expanded :is([data-t=character],[data-t=skills],[data-t=quests],[data-t=beasts]) .ic{position:static!important;font-size:17px;transform:none!important}
+body #hud #menu.expanded button.bb-btn{padding:0!important;align-items:center}
+body #hud #barra #auto{background:none!important;border:0 solid transparent;border-image:var(--kit-btn-purple) 31 fill / 10px!important;color:white}
+
+/* Keep the legacy restore controls reachable for existing compact-mode saves. */
+body:not(.hl-m):not(.hl-l):not(.hl-a) #hud #hl,
+body:not(.hl-m):not(.hl-l):not(.hl-a) #hud #hlA{display:none!important}
+
+/* Snow light, deep water and warm lanterns. One continuous face at every DPR. */
+:root{--kit-panel-lg:var(--kit-panel);--kit-panel-lg-slice:23;--ice:#a1edff;--ocean:#132540;--deep:#0e1a33;--sun:#ffda81}
+body #tela .abre>.lista,body #hud #barra{border:0!important;background:none!important;box-shadow:none!important;filter:none;padding:0;gap:9px}
+body #tela .abre>.lista{gap:14px}
+body .bb-btn.bb-btn,body #tela .abre>.lista .bt.bb-btn{
+ --lit:#a0e9ff;--top:#459cc8;--base:#28578c;--lip:#183660;
+ border-image:none!important;border:2px solid #101933!important;border-radius:9px!important;
+ background:linear-gradient(var(--lit),var(--top) 16%,var(--base) 88%,var(--lip) 90%)!important;
+ box-shadow:inset 0 2px #ffffff85,inset 2px 0 #ffffff27,inset -2px 0 #09224426,inset 0 -3px var(--lip)!important;
+ filter:drop-shadow(0 2px 0 #0c18345e);color:white!important;text-shadow:0 2px #102747aa!important
+}
+body .bb-btn:is(.bb-btn-lantern,[aria-selected=true]),body #tela .abre>.lista .bt.bb-btn-lantern{--lit:#fff6ba;--top:#ffd469;--base:#f6a435;--lip:#be6229;color:#382135!important;text-shadow:0 1px #fff5beab!important}
+body .bb-btn.bb-btn-danger{--lit:#cefff9;--top:#67d4cb;--base:#17839a;--lip:#0d546f;color:#132643!important;text-shadow:none!important}
+body .bb-btn.bb-btn:hover:not(:disabled){filter:brightness(1.13)}
+body .bb-btn.bb-btn:active:not(:disabled){transform:translateY(2px);filter:brightness(.95)}
+body #tela .abre>.lista .bb-btn{min-height:54px;border-radius:12px!important}
+body #hud #barra .sl.bb-btn{border-radius:10px!important}
+body #hud #barra .sl kbd{background:#0d2345;left:2px;top:2px}
+body #tela .bb-card.jan{--px:Pixelify;--txt:Pixelify;--tx2:#b7d3eb;border-image:var(--kit-panel) 23 / 11px!important;border-width:9px;background:var(--deep)!important;box-shadow:0 12px 42px #0007!important;backdrop-filter:none}
+body #tela .jan :is(header,footer,.rola,.abas.lado,.arv,.inv,.mis){background:var(--deep)!important}
+body #tela .jan :is(.fxi,.heroi,.eu,.cartao,.evS,.atr,.faixa,.cabG,.acoes){background:var(--ocean)!important;color:#faf6e6;border-color:#395a7e}
+body #tela .jan :is(.atr,.evS,.faixa,.cx,.cartao){box-shadow:inset 0 0 0 1px #417096;border-radius:7px}
+body #tela .jan :is(.cx,.kq,.tag,.filtros button){background-color:#214165!important;color:#e2f4ff}
+body #tela .jan :is(.filtros button[aria-pressed=true],.filtros button.on,.cx:hover){background:#356189!important;color:var(--sun)}
+body #tela .jan :is(h2,h3,.nm,.v,.sub,.ef,.prox,.no,.tq,.est,.det1,.barra,.ajuda){font-family:Pixelify!important}
+body #tela .jan .bb-title-3d{color:var(--sun);letter-spacing:.04em}
+body #tela .jan .atr .nm,body #tela .jan .fxi h2{color:var(--ice)}
+body #tela .jan .abas.lado{gap:6px;padding-top:12px}
+body #tela .jan .abas.lado .bb-btn{padding:0;min-height:34px}
+body #tela .jan .atG{gap:7px}
+body #tela .jan .atr{padding:10px}
+body #tela .jan .arv .evS~.faixa{display:none}
+body #tela .jan .mis:has(.riverJournal){display:block;overflow:auto}
+body #tela .mis:has(.riverJournal)>:not(.riverJournal){display:none!important}
+.riverJournal{margin:auto;max-width:720px;padding:clamp(12px,3vw,36px);font:500 17px/1.35 Pixelify}
+.riverJournal small{color:var(--ice)}
+.riverJournal .kit-bar{margin:10px 0 24px}
+body #tela .riverJournal h2{font-size:27px;margin-bottom:6px}
+.riverJournal ol{margin:22px 0 0;padding:0}
+.riverJournal li{display:flex;align-items:center;gap:14px;background:var(--ocean);padding:12px;margin:6px 0;border-radius:6px}
+.riverJournal li small{margin-left:auto}
+.riverJournal li b{color:var(--sun);font-size:13px}
+.riverJournal li:first-child{background:#254b6e}
+body #fala #fCx.bb-dialog{border-width:13px;flex-direction:column;gap:6px;background:none!important;padding:19px 12px 10px calc(var(--rw) + 12px);color:var(--color-paper);--px:Pixelify}
+body #fala #fCx .bb-dialog-name{top:-28px;background:var(--sun);height:32px}
+body #fala #fCx .bb-dialog-name :is(b,span){font:700 15px Pixelify;color:var(--deep)}
+body #fala #fTxt{font:500 18px/1.25 Pixelify}
+body #riverParty input.bb-input{background:#112141;color:white;border:2px solid #5183a9}
+@media(max-width:600px){body #tela .jan .atr{padding:5px}.riverJournal li{gap:6px;font-size:14px}.riverJournal li small{display:none}body #hud #barra{gap:4px}}
+.riverRoute{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:9px;margin:22px 0}
+.riverRoute div{display:grid;gap:5px;padding:12px;background:#172c49;border:2px solid #274361;border-radius:8px;color:#9cb6ce}
+.riverRoute .here{background:#254b6e;border-color:#ffcf69;color:#ffdf96}
+.riverRoute .visited{color:#85efce;border-color:#438787}
+body #tela .jan :is(.atr .nm,.evS,.heroi .cab) b{font-family:Pixelify!important}
+body #tela .jan .inv .grd:empty+.sub{display:none}
+body #tela .jan .inv .fxi .bt:only-child[data-a=irA][data-v^="g:"]{display:none}
+body #tela .jan .arv .kq{background:#11233b!important}
+body #tela .jan .arv .no{margin-top:6px}
+body #tela .jan .arv .ecSk{margin-top:8px}
+body aside.knockHud.riverSpeech{width:min(450px,80vw);padding:18px 14px 10px;text-align:left;color:#fff3dc;font:500 18px/1.3 Pixelify}
+body aside.riverSpeech .bb-dialog-name{top:-26px;background:var(--sun);font:700 14px Pixelify;letter-spacing:.04em}
+body:not(.riverFight) aside.knockHud.riverSpeech{top:auto;bottom:35%}
+@media(max-height:500px){body:not(.riverFight) aside.knockHud.riverSpeech{bottom:38%;font-size:15px;padding:10px}}
+/* River field kit */
+body #riverParty #partyToggle.bb-btn,body #hud #menu .bb-btn{height:42px!important;min-height:42px!important;box-sizing:border-box;display:flex;align-items:center;justify-content:center;margin:0;padding-block:0}
+body #riverParty{top:12px!important}
+body #riverParty #partyToggle{margin-left:auto!important}
+body #hud #menu{top:10px!important}
+body :is(#menu,.jan) [data-river-icon] :is(.ic,.pxi,.ci>i,.ci>svg),body .jan .x[data-river-icon] svg{display:none!important}
+body :is(#menu,.jan) [data-river-icon]::after{content:"";display:block;width:25px;height:25px;flex:none;background:var(--sprite)!important;pointer-events:none;order:-1}
+body #hud #menu #riverMore{font-size:0!important;gap:0}
+body .jan .vagas .vz[data-river-icon]::after,body .jan .grd .mais[data-river-icon]::after{position:absolute;inset:5px;margin:auto;opacity:.65}
+body .jan .vagas .vz[data-river-icon] .ci,body .jan .mais[data-river-icon] .ci{visibility:hidden}
+body #hud #mini{border:3px solid #102544!important;border-radius:16px!important;overflow:hidden;box-shadow:0 0 0 2px #9de7fa,0 4px 0 2px #153153,0 5px 12px #0b203b80!important}
+body #hud #mini canvas{border-radius:12px;filter:saturate(1.2)}
+body #hud #miniZ,body #mini #astro{display:none!important}
+body #marcas .rumo .g{background:none;box-shadow:none;border-radius:0;width:36px;height:36px}
+body #marcas .rumo .g .i{display:block;width:36px;height:36px;background:url(./river-compass.svg) center/contain no-repeat;image-rendering:pixelated}
+body #marcas .rumo .g .i>*{display:none}
+body #marcas .rumo .s{inset:-12px;filter:drop-shadow(0 2px #031731)}
+body #marcas .rumo .s:before{border:0;width:18px;height:10px;margin-left:-9px;background:#55eaff;clip-path:polygon(44% 0,56% 0,56% 20%,67% 20%,67% 40%,78% 40%,78% 60%,89% 60%,89% 80%,100% 80%,100% 100%,67% 100%,67% 80%,33% 80%,33% 100%,0 100%,0 80%,11% 80%,11% 60%,22% 60%,22% 40%,33% 40%,33% 20%,44% 20%)}
+body #marcas .rumo b{margin-top:11px;padding:1px 7px;background:#0d243f;color:#f1fdff;border:2px solid #86d8fa;border-radius:0;font:700 14px/17px Pixelify;text-shadow:none;clip-path:polygon(4px 0,calc(100% - 4px) 0,calc(100% - 4px) 2px,100% 2px,100% calc(100% - 2px),calc(100% - 4px) calc(100% - 2px),calc(100% - 4px) 100%,4px 100%,4px calc(100% - 2px),0 calc(100% - 2px),0 2px,4px 2px)}
+body #tela .mapaG .mpQ{background:#123555;box-shadow:inset 0 0 0 3px #789ec3;border-radius:12px;overflow:hidden}
+body #tela .mapaG .mpQ:after{box-shadow:inset 0 0 0 2px #80d7ea,inset 0 0 22px #10284f88;border-radius:12px}
+body #tela .mapaG :is(.mpF,.mpZ,.hrM,.mpN,.alv,.lu,.mpC){background:#102746!important;border:1px solid #437799!important;color:#dcf9ff!important;border-radius:9px;font-family:Pixelify}
+body #tela .mapaG :is(.mpF,.mpZ) button{color:#deefff;background:none;border-radius:6px}
+body #tela .mpF [data-river-icon]:after{width:19px;height:19px}
+body #tela .mpF button[aria-pressed=true],body #tela .mapaG .mpZ button:hover{background:#265f86}
+body #tela .mpI .zn small{display:none}
+body #tela .mpI .zn b{font:700 16px Pixelify;color:#fff;text-shadow:0 2px #0a2643,0 0 4px #071938}
+body #tela .mpI .euM path{fill:#32e3fc;stroke:#0e2845}
+body #tela .mpI .lg[data-river-icon]:after{position:absolute;inset:2px;margin:auto;filter:drop-shadow(0 2px 1px #0e2245)}
+body #tela .mpL .lu{margin:5px 0;display:flex;align-items:center;gap:6px;padding:8px}
+body #tela .mpL .lu .sm{display:none}
+body #tela .mpL .lu .num{margin-left:auto;color:#8bedff}
+body #tela .mpL .alv b,body #tela .mpL .lu b{font:700 16px Pixelify;color:#b9edff}
+body #tela .mpL .alv small{color:#ffd271}
+@media(max-width:680px){body #hud #menu{top:100px!important}}
+@media(max-width:500px){body #riverParty{top:54px!important}}
+
+body #tela .jan .ouro[data-river-icon]::after{width:18px;height:18px}
+body #tela .jan .ouro[data-river-icon] .ic{display:none!important}
+body #tela .jan .ouro[data-river-icon]{display:inline-flex;align-items:center;gap:5px}
+body #tela .jan .inv .mais[data-river-icon]:after{inset:1px auto auto 50%;transform:translateX(-50%);width:18px;height:18px}
+body #tela .jan .mpL .lu small{display:none}
+body #hud #eu .ouro .ic{display:none}
+body #hud #eu .ouro:before{content:"";display:inline-block;width:16px;height:16px;vertical-align:middle;background:url(arte/kit/river-items.png) 100% 9.09091%/600% 1200% no-repeat}
+body #hud #riverTask{padding-left:42px}
+body #hud #riverTask:before,.riverJournal h2:before,body #tela .mpL .alv:first-child:before{content:"";display:block;float:left;background:var(--task);width:38px;height:38px;margin:0 10px 0 0}
+body #hud #riverTask:before{position:absolute;top:50%;left:3px;width:33px;height:33px;transform:translateY(-50%)}
+.riverJournal h2:before{width:56px;height:56px}
+body #tela .mpL .alv:first-child:before{width:30px;height:30px}
+body #tela .mpL .alv .acoes{clear:both}
+body #hud #riverTask:has(b[hidden]){min-height:30px}
+.riverStore{margin:12px 0;padding:10px;background:#182e4b;border:1px solid #386085;border-radius:8px}
+body #tela .riverStore button{display:flex;width:100%;align-items:center;gap:8px;background:#264c70;color:#eef8ff;padding:5px 8px;margin-top:4px;border-radius:6px;text-align:left;font:600 14px Pixelify}
+.riverStore button:not(:disabled):hover{filter:brightness(1.2)}
+.riverStore button:disabled{opacity:.58}
+.riverStore strong{margin-left:auto;color:#ffdf84;white-space:nowrap}
+.riverSprite{display:inline-block;width:30px;height:30px;flex:none}
+
+body #hud #menu{display:flex;flex-flow:row nowrap;align-items:center;gap:6px;width:max-content;padding:0}
+body #hud #menu #riverParty{position:relative;inset:auto!important;transform:none;order:-1;pointer-events:auto}
+body #hud #menu #riverParty[hidden],body #hud #menu #riverParty [hidden]{display:none!important}
+body #hud #menu #riverParty button.bb-btn{width:auto;min-width:76px;padding:0 12px;white-space:nowrap}
+body #hud #menu #riverParty article{top:100%;right:auto;left:0;box-sizing:border-box;width:222px;background:#102441}
+body #hud #menu #riverParty article .bb-btn{display:inline-flex;height:34px!important;min-height:34px!important}
+body #hud #menu.expanded [data-t=beasts]{top:182px}
+body #hud #menu.expanded [data-t=quests]{top:138px}
+body #hud #menu.expanded [data-t=skills]{top:94px}
+body #hud #menu [data-t=pause]::after{background:#e7f9ff!important;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M9 1h6v3h2l2-2 3 3-2 2v2h3v6h-3v2l2 2-3 3-2-2h-2v3H9v-3H7l-2 2-3-3 2-2v-2H1V9h3V7L2 5l3-3 2 2h2zM10 8v1H9v1H8v4h1v1h1v1h4v-1h1v-1h1v-4h-1V9h-1V8z'/%3E%3C/svg%3E") center/contain no-repeat}
+body #hud #menu [data-t=pause]{filter:drop-shadow(0 2px 1px #00122688)}
+body #hud #menu [data-t=pause] .ic,body #hud #menu [data-t=pause] .pxi,#montaB{display:none!important}
+body #tela .jan .riverField{display:block;overflow:auto;padding:12px 20px 26px;font:500 17px/1.25 Pixelify;min-height:0}
+.riverEntries{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
+.riverSummary,.riverEntry{display:flex;align-items:center;gap:12px;padding:12px;background:#1a3352;border-radius:8px;box-shadow:inset 0 0 0 1px #335274}
+.riverSummary{background:#164360;color:#ffda86}
+.riverField small{display:block;color:#b6d7ef;margin-top:4px;font-size:14px}
+body #tela .riverField h3{margin:18px 0 9px}
+body #tela .riverField .riverSprite{display:block;width:44px;height:44px;flex:none}
+.undiscovered .riverSprite{filter:brightness(.18)}
+.undiscovered{color:#93a9c5;background:#14253e}
+body #tela .jan .riverSettings:not(.tcD){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(365px,100%),1fr));gap:22px;overflow:auto;align-content:start;padding:18px}
+body #tela .jan .riverSettings:not(.tcD)>section{display:block;width:auto;overflow:visible;min-width:0;padding:0}
+body #tela .jan .riverSettings p{line-height:1.5;color:#c4dded}
+body #tela .jan .riverSettings .opc{margin-bottom:20px}
+body #tela[data-nome=pause] .jan :is(.tcB,.seg3 button,.liga,.tcF,kbd){font-family:Pixelify;color:#def2ff;background:#1b395c;border-color:#45698d}
+body #tela[data-nome=pause] .jan :is(.seg3 button,.liga)[aria-checked=true],body #tela[data-nome=pause] .jan .tcB.esp{color:#122444;background:#ffca64}
+body #tela[data-nome=pause] .jan .tcB:hover{background:#275782}
+@media(max-width:680px){body #hud #menu #riverParty article{left:auto;right:-143px}body #tela .jan .riverField{padding:8px}}
+body #tela .jan .riverSettings:not(.tcD) .opc:not(.graf){display:block}
+body #tela .jan .riverSettings:not(.tcD) .opc>div{min-height:44px;flex-wrap:wrap;gap:6px;padding:6px 2px}
+body #tela .jan .riverSettings:not(.tcD) h3{display:block;margin:4px 0 12px}
+body #tela .jan .riverSettings:not(.tcD) .graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(365px,100%),1fr));gap:8px 24px}
+body #tela .jan .riverSettings:not(.tcD) section{border:0}
+body #tela .jan .riverSettings:not(.tcD) .opc>div>span:first-child{min-width:90px}
+body #tela .jan .riverSettings[data-river-tab=o] section,body #tela .jan .riverSettings[data-river-tab=g] section{padding:12px;background:#152d49;border-radius:8px}
+@media(max-width:620px){body #tela[data-nome=pause] header h2{display:none}body #tela[data-nome=pause] .opT .bb-btn{padding:3px 5px;font-size:12px!important}}
+#riverProfile{margin:auto;width:min(374px,94vw);padding:20px;color:#fff4d6;font:16px var(--font-display)}
+#riverProfile::backdrop{background:#030d22a8}
+#riverProfile label{display:block;text-align:center;color:#ffdb80;font:24px Silkscreen;margin-bottom:16px}
+#riverProfile input{box-sizing:border-box;width:100%;padding:11px;background:#07162e;border:2px solid #60bad8;color:white;font:19px Pixelify,system-ui;user-select:text;outline-offset:2px}
+#riverProfile input::placeholder{color:#99bdd5}
+#riverProfile input[aria-invalid=true]{border-color:#ff8667}
+#profileHint{color:#b3dbf1;margin:6px 0 16px;font-size:15px}
+#riverProfile input[aria-invalid=true]+div{color:#ffae8c}
+#riverProfile footer{display:grid;grid-template-columns:1fr 1.45fr;gap:10px}
+body #tela .jan .riverPortrait{display:block;width:78px;height:78px;flex:none;background:url(arte/kit/river-faces.png) 0 0/200% 200%;border:0;border-radius:0;box-shadow:none;clip-path:polygon(10% 0,90% 0,100% 10%,100% 90%,90% 100%,10% 100%,0 90%,0 10%)}
+body #tela .jan .quemA b{max-width:100%;overflow-wrap:anywhere}
+
+/* The centre notch marks the phase change. No text or panel over the fight. */
+body #riverBoss{position:fixed;left:50%;top:20px;transform:translateX(-50%);width:clamp(252px,32vw,490px);z-index:29;pointer-events:none;filter:drop-shadow(0 3px 1px #07182b99)}
+body:has(#iceRank:not([hidden])) #riverBoss{top:80px}
+#riverBoss .drive{position:relative;height:19px;box-sizing:border-box;background:linear-gradient(#e6ffff,#5195b4 44%,#275477 53%,#a4e6f8);clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,11px 100%)}
+#riverBoss .drive:before,#riverBoss .drive i,#riverBoss .drive span{content:'';position:absolute;inset:2px 5px;background:#0a192f;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,8px 100%)}
+#riverBoss .drive i,#riverBoss .drive span{inset:4px 9px;transform-origin:left;transform:scaleX(var(--life));transition:transform .11s linear;background:linear-gradient(#ffa294 0 15%,#fa4e5c 15% 51%,#d02a45 51% 80%,#ac1436 80%)}
+#riverBoss .drive i{background:#ffe89b;transition:transform .45s ease-out .11s}
+#riverBoss.overdrive .drive span{background:linear-gradient(#ffea94,#ff8331 46%,#fb4519 52%,#c42520)}
+#riverBoss .drive:after{content:'';position:absolute;left:50%;top:0;transform:translateX(-50%);height:8px;width:12px;clip-path:polygon(0 0,100% 0,50% 100%);background:#fff1ae}
+body #tela .abre h1:has(.downriverLogo){display:flex;justify-content:center;margin:0 0 clamp(14px,3vh,34px);line-height:0}
+.downriverLogo{display:block;flex:none;width:min(39vw,56vh,520px);height:auto;filter:drop-shadow(0 5px 5px #020a2866)}
+body #carrega .downriverLogo{width:min(50vw,64vh,600px)}

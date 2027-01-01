@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+ <defs>
+  <linearGradient id="brass" x2="0" y2="1">
+   <stop stop-color="#ffe8a1"/><stop offset=".13" stop-color="#ca9754"/><stop offset=".48" stop-color="#765032"/><stop offset=".88" stop-color="#c59954"/><stop offset="1" stop-color="#735032"/>
+  </linearGradient>
+  <linearGradient id="sea" x2="0" y2="1">
+   <stop stop-color="#234764"/><stop offset=".25" stop-color="#102e42"/><stop offset="1" stop-color="#061627"/>
+  </linearGradient>
+  <g id="cap">
+   <path fill="#081323" d="M0 19V9L9 0H22L17 5H10L5 10V14Z"/>
+   <path fill="url(#brass)" d="M2 16V9L9 2H19L15 6H11L6 11V12Z"/>
+   <path fill="#ffde8c" d="M2 10L10 2H14L9 5Z"/>
+   <path fill="#54dcec" stroke="#0a2535" d="M8 12l4-4 4 4-4 4Z"/>
+   <path fill="#eaffff" d="M10 12l2-2 1 1-2 2Z"/>
+  </g>
+ </defs>
+ <path fill="#050e19" d="M0 10L10 0H86L96 10V86L86 96H10L0 86Z"/>
+ <path fill="url(#brass)" d="M2 10L10 2H86L94 10V86L86 94H10L2 86Z"/>
+ <path fill="url(#sea)" stroke="#092036" stroke-width="2" d="M5 12L12 5H84L91 12V84L84 91H12L5 84Z"/>
+ <path fill="none" stroke="#457486" d="M7.5 15L15 7.5H81L88.5 15V81L81 88.5H15L7.5 81Z"/>
+ <use href="#cap"/><use href="#cap" transform="translate(96 0) scale(-1 1)"/><use href="#cap" transform="translate(0 96) scale(1 -1)"/><use href="#cap" transform="translate(96 96) scale(-1 -1)"/>
+</svg>

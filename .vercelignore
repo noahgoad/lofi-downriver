@@ -1,0 +1,13 @@
+worker/
+docs/
+market-move/
+market-testnet/
+web3-client/
+tests/
+*.py
+**/*.cjs
+keeper-preview.html
+river-network.json
+hd2d/world.json
+hd2d/routes.json
+README.md

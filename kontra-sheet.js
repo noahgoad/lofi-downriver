@@ -1,0 +1,9 @@
+(()=>{var f;function p(){return f}var o=class h{constructor({spriteSheet:t,frames:i,frameRate:s,loop:n=!0,name:e}){let{width:r,height:a,spacing:u=0,margin:c=0}=t.frame;Object.assign(this,{spriteSheet:t,frames:i,frameRate:s,loop:n,name:e,width:r,height:a,spacing:u,margin:c,isStopped:!1,_f:0,_a:0})}clone(){return new h(this)}start(){this.isStopped=!1,this.loop||this.reset()}stop(){this.isStopped=!0}reset(){this._f=0,this._a=0}update(t=1/60){if(!this.isStopped){if(!this.loop&&this._f==this.frames.length-1){this.stop();return}for(this._a+=t;this._a*this.frameRate>=1;)this._f=++this._f%this.frames.length,this._a-=1/this.frameRate}}render({x:t,y:i,width:s=this.width,height:n=this.height,context:e=p()}){let r=this.frames[this._f]/this.spriteSheet._f|0,a=this.frames[this._f]%this.spriteSheet._f|0;e.drawImage(this.spriteSheet.image,this.margin+a*this.width+(a*2+1)*this.spacing,this.margin+r*this.height+(r*2+1)*this.spacing,this.width,this.height,t,i,s,n)}};function _(){return new o(...arguments)}function g(h){if(+h==h)return h;let t=[],i=h.split(".."),s=+i[0],n=+i[1],e=s;if(s<n)for(;e<=n;e++)t.push(e);else for(;e>=n;e--)t.push(e);return t}var l=class{constructor({image:t,frameWidth:i,frameHeight:s,spacing:n=0,margin:e=0,animations:r}={}){if(!t)throw Error("You must provide an Image for the SpriteSheet");this.animations={},this.image=t,this.frame={width:i,height:s,spacing:n,margin:e},this._f=(t.width-e)/i|0,this.createAnimations(r)}createAnimations(t){let i,s;for(s in t){let{frames:n,frameRate:e,loop:r}=t[s];if(i=[],n==null)throw Error("Animation "+s+" must provide a frames property");[].concat(n).map(a=>{i=i.concat(g(a))}),this.animations[s]=_({spriteSheet:this,frames:i,frameRate:e,loop:r,name:s})}}};function d(){return new l(...arguments)}window.KeeperSheet=d;})();
+/*! Bundled license information:
+
+kontra/kontra.mjs:
+  (**
+   * @preserve
+   * Kontra.js v10.0.2
+   *)
+*/

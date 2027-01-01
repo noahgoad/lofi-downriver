@@ -1,0 +1,1 @@
+{"name":"lofi-yeti-river","main":"main.py","compatibility_date":"2026-06-01","compatibility_flags":["python_workers","disable_python_external_sdk"],"durable_objects":{"bindings":[{"name":"RIVER","class_name":"River"}]},"migrations":[{"tag":"v1","new_sqlite_classes":["River"]}]}

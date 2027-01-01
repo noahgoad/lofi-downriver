@@ -1,0 +1,31 @@
+{
+  "A": "0xb4d07e31ced0022ea62afacb327e9fcba33bf3b537a587ff2b302864bc778648",
+  "B": "0x0439e2b360d99ca4c892f3c8692a99241032b87c4c9256122aeb3c3590975a3f",
+  "digest": "BGmFTLeXyHLVwL7Reip2unBNo5LSubim6bfsd51JTJk8",
+  "steps": [
+    {
+      "name": "issue + fund",
+      "digest": "GRWsbpxG9ZaoFBpgoGi9gCgamN6VSXVoAYJXCjg7pQm"
+    },
+    {
+      "name": "list",
+      "digest": "HiqLs6nJPhvKnAuc4KunNne2Ymdmn3t27gzNmbe4tM6A"
+    },
+    {
+      "name": "cancel",
+      "digest": "3SA8nDFK2pjStfpxaDD2NMJPW7VpysDzQQsMu4N2nF5F"
+    },
+    {
+      "name": "list",
+      "digest": "8S34zuB3QHztU3UonCZvYK9dW9Hv1hdo8wGW5WoWww3E"
+    },
+    {
+      "name": "buy",
+      "digest": "6FYzzx4isvEyzshVWxj1WHo3pVyJg7e6ZfjXyWjfqDEu"
+    },
+    {
+      "name": "use",
+      "digest": "AiDDebEwSTKXN2hjz9LjM5gPNUEU2aXAJCox3y1sGNRn"
+    }
+  ]
+}

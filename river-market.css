@@ -1,0 +1,117 @@
+#villageMarket[open]{--font-display:Pixelify,system-ui;--accent:#92f1fa;position:fixed;inset:0;margin:0;padding:0;border:0;border-radius:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:#08051a;color:#fff3d2;font:18px/1.2 var(--font-display);text-align:left}
+#villageMarket[data-shop=gold]{--accent:#ffd377}
+#villageMarket *{box-sizing:border-box}
+#villageMarket .scene{display:grid;grid-template-columns:40% minmax(0,1fr);gap:3%;width:min(94%,1310px);height:92%;margin:4dvh auto;align-items:center}
+#villageMarket aside{height:100%;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#villageMarket .keeper{width:min(94%,49dvh);aspect-ratio:3/4;background:url(arte/kit/keepers.png) right center/200% 100%;filter:drop-shadow(0 10px 5px #040d29a8)}
+#villageMarket[data-shop=gold] .keeper{background-position:left top}
+#villageMarket :is(.speech,.counter){border:10px solid transparent;border-image:var(--kit-panel) 23 / 13px;background:#0d1b35f5;box-shadow:0 10px 30px #02091f80}
+#villageMarket .speech{width:100%;padding:12px 16px;color:#edf6ff}
+#villageMarket .speech b{display:block;color:var(--accent);margin-bottom:5px}
+#villageMarket .counter{display:flex;flex-direction:column;height:min(100%,790px);min-height:0;padding:clamp(8px,1.2vw,19px)}
+#villageMarket :is(header,nav,.offer,.account,.price,header span,h4){display:flex;align-items:center;gap:8px}
+#villageMarket header,#villageMarket h4{justify-content:space-between}
+#villageMarket header strong{font:clamp(20px,2.5vw,34px)/1.1 Silkscreen,monospace;color:var(--accent);text-shadow:0 3px #55375d,0 5px #020920}
+#villageMarket header span,#villageMarket .price{color:#ffda7b;white-space:nowrap}
+#villageMarket header span{background:#081226;padding:6px 12px;border-radius:6px}
+#villageMarket small,#villageMarket .stats,#villageMarket footer{display:block;color:#adcbe3;font-size:15px;overflow-wrap:anywhere}
+#villageMarket footer{padding-top:9px;color:var(--accent)}
+#villageMarket .stats{margin:7px 0 10px}
+#villageMarket nav,#villageMarket .account{margin-bottom:10px;flex-wrap:wrap;gap:4px}
+#villageMarket .account small{flex:1;min-width:80px}
+#villageMarket button.bb-btn{cursor:pointer;padding:9px 14px;min-height:38px;font:700 16px/1.1 var(--font-display)!important}
+#villageMarket nav button{flex:auto}
+#villageMarket button:disabled{opacity:.52;cursor:default}
+#villageMarket button:hover:enabled{filter:brightness(1.15)}
+#villageMarket [data-act=close]{position:absolute;top:12px;left:12px;z-index:2;font:700 25px/1 system-ui!important;padding:5px;width:44px;height:44px}
+#villageMarket main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-color:#5781a9 #081631;scrollbar-width:thin;border-block:1px solid #456183;padding-right:5px}
+#villageMarket .offer{border-bottom:1px solid #314761;padding:8px 5px;gap:12px}
+#villageMarket .offer:hover{background:#39588144}
+#villageMarket .offer div{min-width:0;flex:1;overflow-wrap:anywhere}
+#villageMarket .offer small{margin-top:3px}
+#villageMarket .riverSprite{display:inline-block;width:46px;height:46px;flex:none;image-rendering:pixelated;vertical-align:middle}
+#villageMarket :is(header,.price) .riverSprite{width:22px;height:22px}
+#villageMarket .offer button{min-width:68px}
+#villageMarket .ledger,#villageMarket .stalls{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(130px,1fr);gap:12px;padding-top:8px}
+#villageMarket .stalls{grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr))}
+#villageMarket article{background:#172d49;padding:10px;border-radius:6px;align-self:start}
+#villageMarket article .offer{gap:6px;padding-inline:0}
+#villageMarket h4{color:var(--accent);margin:8px 0;font-size:18px}
+#villageMarket a{color:var(--accent)}
+#villageMarket section{text-align:center;overflow-wrap:anywhere;padding:24px 8px}
+#villageMarket section button{margin:4px}
+#villageMarket section i{width:72px;height:72px}
+#villageMarket :is(input,select){font:inherit;background:#08172c;border:1px solid #6681a6;padding:7px;color:#ffdf95;min-width:0}
+#villageMarket input{width:8em}
+@media(max-width:960px){
+#villageMarket .scene{grid-template-columns:32% minmax(0,1fr);gap:2%}
+#villageMarket .ledger{grid-template-columns:1fr}
+#villageMarket button.bb-btn{padding:7px 10px;font-size:14px!important}
+#villageMarket .speech{font-size:16px;padding:7px}
+}
+@media(max-width:700px) and (orientation:portrait){
+#villageMarket .scene{display:flex;flex-direction:column;height:98%;margin:1dvh auto;gap:6px}
+#villageMarket aside{height:17%;flex-direction:row;padding-left:46px}
+#villageMarket .keeper{height:100%;width:auto;flex:none}
+#villageMarket .speech{font-size:14px}
+#villageMarket .counter{width:100%;flex:1}
+}
+@media(max-width:700px),(max-height:460px){
+#villageMarket .scene{width:98%}
+#villageMarket .counter{padding:5px}
+#villageMarket header strong{font-size:18px}
+#villageMarket .offer{gap:5px;font-size:15px}
+#villageMarket .offer>.riverSprite{width:34px;height:34px}
+#villageMarket :is(small,.stats,footer,header span){font-size:13px}
+#villageMarket button.bb-btn{min-height:32px;padding:5px 8px;font-size:13px!important}
+#villageMarket :is(nav,.stats,.account){margin-block:3px}
+#villageMarket .offer button{min-width:48px}
+}
+@media(max-height:460px){
+#villageMarket .keeper{width:min(36dvh,80%)}
+#villageMarket .speech{font-size:13px}
+}
+#villageMarket .keeper{position:relative}
+#villageMarket .keeper:has(canvas[data-frame]){background-image:none}
+#villageMarket .keeper canvas{position:absolute;inset:0;width:100%;height:100%}
+
+[data-shop=gold]{--room:url(arte/kit/market-world3.png)}
+[data-shop=exchange]{--room:url(arte/kit/exchange-world3.png)}
+.keeper:before{content:"";position:absolute;bottom:2%;left:13%;width:74%;height:9%;background:radial-gradient(ellipse,#070717be,transparent 70%)}
+
+/* Lantern Lane lighting on the scenery only. */
+#villageMarket[open],section[data-shop]{isolation:isolate}
+section[data-shop]{position:relative;overflow:hidden}
+#villageMarket[open]::before,section[data-shop]::before,
+#villageMarket[open]::after,section[data-shop]::after{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:-1
+}
+#villageMarket[open]::before,section[data-shop]::before{
+
+ background:var(--room) left 50% /cover no-repeat;
+ filter:blur(1px) brightness(.71) saturate(.88);
+}
+#villageMarket[open]::before{inset:-4px;background-size:78vw auto;background-color:#12152c;mask-image:linear-gradient(to right,black 47%,transparent 69%)}
+
+#villageMarket[open]::after,section[data-shop]::after{
+ background:radial-gradient(ellipse at 40% 47%,transparent 24%,rgba(12,15,42,.5) 95%),linear-gradient(transparent 56%,#11152f77 64%,#12152c min(82%,43vw))
+}
+section[data-shop]::before{background-size:auto max(83%,29vw);background-color:#554440}
+section[data-shop=gold]::before{background-position:9% top}
+section[data-shop=exchange]::before{background-position:13% top}
+section[data-shop]::after{background:linear-gradient(#12112715 50%,#11152f55 67%,#10152d 83%)}
+@media(orientation:portrait){section[data-shop]::before{background-size:auto max(83%,57vw)}}
+
+
+#villageMarket[open][data-shop]::before{background-position:left top}
+#villageMarket[open][data-shop=gold]::before{background-position:-5.8vw top}
+#villageMarket[open][data-shop=exchange]::before{background-position:-6.5vw top}
+@media(max-aspect-ratio:3/2){#villageMarket[open]::after{background:linear-gradient(transparent 60%,#12152c 82%)}#villageMarket[open][data-shop]::before{background-size:auto 84%;background-position:12% top}}
+
+
+#villageMarket .tonicQty{display:inline-flex;align-items:center;gap:4px;color:#fff1cd}
+#villageMarket .tonicQty output{min-width:18px;text-align:center}
+#villageMarket .offer .tonicQty button.bb-btn{width:30px;min-width:30px;min-height:30px;padding:3px}
+#villageMarket .oneUnit{color:#abdafa}
+#villageMarket[data-shop=gold] .price{min-width:65px;justify-content:flex-end}
+#villageMarket .offer:has([data-act=buyGold]:disabled) small{color:#ffbd8a}

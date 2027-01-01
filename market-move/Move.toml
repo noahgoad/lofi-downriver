@@ -1,0 +1,6 @@
+[package]
+name = "river_market"
+edition = "2024"
+
+[addresses]
+river_market = "0x0"

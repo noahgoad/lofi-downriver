@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "name": "Yeti Village \u2022 Meltwater Court",
+  "player": {
+    "height": 1.8,
+    "radius": 0.44,
+    "step": 0.5
+  },
+  "floors": [
+    {
+      "name": "Snow shelf",
+      "x": -14,
+      "z": 34.5,
+      "X": 14,
+      "Z": 49,
+      "y": 0,
+      "tint": "d2e2f2"
+    },
+    {
+      "name": "Fountain steps",
+      "x": -2.48,
+      "X": 2.48,
+      "z": 31,
+      "Z": 34.5,
+      "y": 3,
+      "tint": "cfbaa7",
+      "type": "stairs",
+      "axis": "z",
+      "end": 0
+    },
+    {
+      "name": "Mid landing",
+      "x": -6,
+      "X": 6,
+      "z": 24,
+      "Z": 31,
+      "y": 3,
+      "tint": "cfbaa7"
+    },
+    {
+      "name": "Pine steps",
+      "x": -2.48,
+      "X": 2.48,
+      "z": 20.5,
+      "Z": 24,
+      "y": 5.8,
+      "tint": "cfbaa7",
+      "type": "stairs",
+      "axis": "z",
+      "end": 3
+    },
+    {
+      "name": "Pine landing",
+      "x": -6,
+      "X": 6,
+      "z": 17,
+      "Z": 20.5,
+      "y": 5.8,
+      "tint": "cfbaa7"
+    }
+  ],
+  "solids": [
+    {
+      "name": "Market",
+      "x": -8.0,
+      "z": 39.7,
+      "X": -4.0,
+      "Z": 42.3,
+      "y": 0,
+      "top": 3.8,
+      "kind": "house",
+      "tint": "e0a245"
+    },
+    {
+      "name": "Exchange",
+      "x": 4.0,
+      "z": 39.7,
+      "X": 8.0,
+      "Z": 42.3,
+      "y": 0,
+      "top": 4,
+      "kind": "house",
+      "tint": "278890"
+    },
+    {
+      "name": "Spring",
+      "x": -2.7,
+      "z": 40.5,
+      "X": 2.7,
+      "Z": 45.5,
+      "y": 0,
+      "top": 2.8,
+      "kind": "tower",
+      "tint": "76bfe1"
+    }
+  ],
+  "lights": [
+    {
+      "x": -7.65,
+      "z": 41.8,
+      "y": 2.65
+    },
+    {
+      "x": 7.65,
+      "z": 41.8,
+      "y": 2.65
+    },
+    {
+      "x": -4.35,
+      "z": 41.8,
+      "y": 2.65
+    },
+    {
+      "x": 4.35,
+      "z": 41.8,
+      "y": 2.65
+    }
+  ],
+  "spots": [
+    [
+      "South approach",
+      0,
+      47,
+      0
+    ],
+    [
+      "Market",
+      -6,
+      44,
+      0
+    ],
+    [
+      "Exchange",
+      6,
+      44,
+      0
+    ],
+    [
+      "North path",
+      0,
+      36,
+      0
+    ],
+    [
+      "Middle",
+      0,
+      27,
+      3
+    ],
+    [
+      "Upper",
+      0,
+      18,
+      5.8
+    ]
+  ],
+  "camera": {
+    "pitch": 39,
+    "fov": 30,
+    "distance": 25,
+    "lift": 1,
+    "ahead": 0
+  }
+}
